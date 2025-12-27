@@ -1,0 +1,1 @@
+# Parameterized N-bit Adder (Behavioral & Structural Verilog)
